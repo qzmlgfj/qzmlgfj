@@ -28,10 +28,10 @@ But now a CRUD boy😭.
 <!--START_SECTION:waka-->
 
 ```txt
-From: 29 November 2026 - To: 06 December 2026
+From: 30 November 2026 - To: 07 December 2026
 
-Other      1 hr 51 mins          █████████████████████████   99.46 %
-Markdown   0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 %
+Other      1 hr 51 mins          ████████████████████▒░░░░   80.85 %
+Markdown   26 mins               ████▓░░░░░░░░░░░░░░░░░░░░   19.15 %
 ```
 
 <!--END_SECTION:waka-->
