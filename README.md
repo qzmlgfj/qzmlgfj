@@ -28,13 +28,13 @@ But now a CRUD boy😭.
 <!--START_SECTION:waka-->
 
 ```txt
-From: 19 December 2026 - To: 26 December 2026
+From: 20 December 2026 - To: 27 December 2026
 
-Other        3 hrs 55 mins         █████████████████░░░░░░░░   68.66 %
-Python       1 hr 11 mins          █████▒░░░░░░░░░░░░░░░░░░░   20.76 %
-JavaScript   28 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   08.40 %
-CSS          4 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.42 %
-Vue          2 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.73 %
+Other        3 hrs 55 mins         ██████████████▒░░░░░░░░░░   57.43 %
+Python       1 hr 11 mins          ████▒░░░░░░░░░░░░░░░░░░░░   17.34 %
+Markdown     1 hr 7 mins           ████░░░░░░░░░░░░░░░░░░░░░   16.39 %
+JavaScript   28 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   07.02 %
+CSS          4 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.19 %
 ```
 
 <!--END_SECTION:waka-->
